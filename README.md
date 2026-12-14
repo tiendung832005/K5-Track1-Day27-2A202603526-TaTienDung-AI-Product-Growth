@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 (Giữ chân hoạt động tuần 2 theo nhịp họp) hiện đạt 49,0% ở Đợt 3, đang màu VÀNG vì tụt khỏi mốc 54,0% của Đợt 1 (58%) và Đợt 2 (55%) ngay sau chiến dịch quảng cáo lớn rồi rơi thẳng xuống 13% ở W6.
+- Luật chạy đầu tiên: Luật 4 (⏹ trên G2) chạy ngay sáng thứ Hai vì tỷ suất lãi gộp sau chi phí AI G2 trong Khối 2 chỉ còn 34,5%, thủng sâu dưới ngưỡng 47,8% khi 9.000 người dùng miễn phí đốt 22,50 triệu đồng tiền AI trên 60,39 triệu đồng doanh thu của 610 người trả tiền.
+- Tôi sẽ KHÔNG: Tuyệt đối không đổ thêm tiền quảng cáo chạy theo con số 12.000 lượt đăng ký mới hay giảm giá gói 99.000đ/tháng khi tệp quảng cáo mở rộng đang bơm người dùng miễn phí giữ chân kém vào đốt sạch lãi gộp.
